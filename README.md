@@ -1,16 +1,21 @@
-# seyamy
+# Seyamy
 
-A new Flutter project.
+A Flutter app for keeping track of fasting days. You set how many days you want to fast, mark each day as you complete it, and the app shows how many are left.
 
-## Getting Started
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.seyamy.seyamy)
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Set and edit the number of days to fast, with a remaining-days counter
+- "Fasting Virtues" section with hadiths on voluntary fasts (Mondays and Thursdays, the white days, Ashura, Arafah and others)
+- Reminder notifications
+- Hijri date
+- Arabic and English
+- Light and dark themes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Built with
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter, Dart
+- flutter_bloc (Cubit), get_it, go_router
+- easy_localization, awesome_notifications, shared_preferences
+- Feature-based folder structure (`lib/features`, `lib/core`, `lib/config`)
